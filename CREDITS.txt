@@ -1,0 +1,1 @@
+See CREDITS.md in the project root for verified Wikimedia Commons sources and licenses.
